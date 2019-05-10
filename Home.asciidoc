@@ -1,0 +1,1 @@
+https://www.meziantou.net/2017/07/03/entity-framework-core-generate-tracking-columns
